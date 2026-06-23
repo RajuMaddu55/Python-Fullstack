@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Orange Table Form</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: aqua;
+      }
+      table {
+        border-collapse: collapse;
+        width: 50%;
+        margin: 40px auto;
+        background-color: green;
+        border-radius: 20px;
+        padding: 20px;
+      }
+      th,
+      td {
+        padding: 12px;
+        text-align: left;
+      }
+      input[type="text"],
+      input[type="email"] {
+        border: none;
+        border-bottom: 2px dotted #333;
+        width: 100%;
+        padding: 6px;
+        font-size: 14px;
+        outline: none;
+        background: transparent;
+      }
+      th {
+        background-color: rgba(255, 255, 255, 0.3);
+        border-radius: 10px;
+      }
+      .submit-btn {
+        display: block;
+        margin: 20px auto 0 auto;
+        padding: 10px 20px;
+        background-color: #fff;
+        color: orange;
+        font-weight: bold;
+        border: 2px solid #fff;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .submit-btn:hover {
+        background-color: orange;
+        color: #fff;
+        border: 2px solid #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <form>
+      <table>
+        <tr>
+          <th>Field</th>
+          <th>Input</th>
+        </tr>
+        <tr>
+          <td>Enter Name</td>
+          <td><input type="text" placeholder="Your name" /></td>
+        </tr>
+        <tr>
+          <td>Enter Email</td>
+          <td><input type="email" placeholder="Your email" /></td>
+        </tr>
+      </table>
+      <button type="submit" class="submit-btn">Submit</button>
+    </form>
+  </body>
+</html>
